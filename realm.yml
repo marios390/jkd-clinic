@@ -1,0 +1,7 @@
+name: petclinic
+title: Pet Clinic
+publisher:
+  url: http://172.17.0.1:8080
+  auth:
+    type: bearer
+    env: EMBABEL_REALM_AUTH_TOKEN
